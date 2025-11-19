@@ -94,3 +94,4 @@ tests/                      # Vitest stubs (router, queue, websocket)
 - Detailed console logging traces routing, progress, and retry attempts (via BullMQ events).
 
 
+"# mock-solana-dex-engine" 
