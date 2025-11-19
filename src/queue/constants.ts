@@ -1,0 +1,3 @@
+export const ORDER_WORKER_CONCURRENCY = 10;
+
+
